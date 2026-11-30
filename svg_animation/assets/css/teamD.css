@@ -1,0 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.dwarf_cenetr_warp {
+    /* background: tomato; */
+    text-align: center;
+}
+
+.dwarf_wrap {
+    /* background-color: skyblue; */
+    text-align: center;
+}
+
+.dwarf_omg_wrap {
+    text-align: center;
+}
