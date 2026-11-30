@@ -1,0 +1,74 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    box-sizing: border-box;
+}
+
+svg {
+    background-color: yellow;
+}
+
+.row {
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-bottom: 1px solid #aaa;
+}
+
+.col {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    border-right: 1px solid #aaa;
+}
+
+.row1 {
+    top: 100px;
+}
+
+.row2 {
+    top: 200px;
+}
+
+.row3 {
+    top: 300px;
+}
+
+.row4 {
+    top: 400px;
+}
+
+.row5 {
+    top: 500px;
+}
+
+.row6 {
+    top: 600px;
+}
+
+.col1 {
+    left: 100px;
+}
+
+.col2 {
+    left: 200px;
+}
+
+.col3 {
+    left: 300px;
+}
+
+.col4 {
+    left: 400px;
+}
+
+.col5 {
+    left: 500px;
+}
+
+.col6 {
+    left: 600px;
+}

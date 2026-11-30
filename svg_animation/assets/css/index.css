@@ -3,6 +3,7 @@
     padding: 0;
 }
 
-body {
-    background-color: tomato;
+
+svg:hover path {
+    fill: skyblue
 }
